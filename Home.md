@@ -1,0 +1,3 @@
+Welcome to the bingung wiki!
+
+Hehehe Informasiotomotif dot com merupakan media online yang menyajikan berita fokus pada info dunia otomotif. Portal ini kami kembangkan berdasarkan minat dan bakat, sehingga informasi yang kami sajikan sangat responsiv bagi pembaca. Berita yang kami tampilkan meliputi info motor dan mobil terbaru, di dalamnya terdapat konten tentang modifikasi, aksesoris, review, bisnis, hingga berbagai berita ter update seputar [Informasi Otomotif](https://www.informasiotomotif.com/)
